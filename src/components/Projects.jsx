@@ -9,15 +9,15 @@ const projects = [
     tech: ["React", "Node", "Express", "MongoDB"],
     image: "/p2.png",
     live: "",
-    github: "https://github.com/nashif-dev/shareShed",
+    github: "https://github.com/naaashif/shareShed",
   },
   {
     title: "Currency Counter",
     desc: "Logic-based JavaScript application to track denominations, calculate totals, and set financial targets.",
     tech: ["JavaScript", "HTML", "CSS"],
     image: "/p1.png",
-     live: "https://cash-counternashif.vercel.app/",
-    github: "https://github.com/nashif-dev/cash-counter",
+     live: "https://currency-counter-nashif.vercel.app/",
+    github: "https://github.com/naaashif/cash-counter",
   },
 ];
 
@@ -39,7 +39,7 @@ export default function Projects() {
           {projects.map((p) => (
             <div
               key={p.title}
-              className="border border-neutral-800 bg-[#161b22] rounded overflow-hidden"
+              className="border border-neutral-800 bg-[#161b22] rounded overflow-hidden font-mono"
             >
               {/* Screenshot */}
               <div
@@ -55,7 +55,7 @@ export default function Projects() {
 
               {/* Content */}
               <div className="p-6 space-y-4">
-                <h3 className="text-green-400 text-xl font-semibold">
+                <h3 className="text-green-400 text-xl font-semibold font-mono">
                   {p.title}
                 </h3>
 

@@ -10,7 +10,7 @@ export default function Footer() {
         <span> &copy; {new Date().getFullYear()} Nashif</span>
 
         <a
-          href="https://github.com/nashift"
+          href="https://github.com/naaashif"
           target="_blank"
           className="flex items-center gap-2 hover:text-green-400">
           <FaGithub /> GitHub

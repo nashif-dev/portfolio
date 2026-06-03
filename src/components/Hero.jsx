@@ -8,25 +8,25 @@ export default function Hero() {
         <div className="text-center space-y-8">
           <h1
             className="text-5xl sm:text-6xl md:text-7xl mb-2
-                      font-semibold
-                      tracking-tight
-                    text-green-400"
+                    tracking-tight
+                    text-green-400
+                    font-Courier md:font-mono font-light"
           >
             Nashif
           </h1>
-          <div className="mx-auto w-60 h-0.5 bg-green-400/60" />
+          <div className="mx-auto w-full h-0.5 bg-green-400/70" />
 
 
-          <p className="text-lg sm:text-xl text-neutral-300 tracking-wide">Full Stack Developer</p>
+          <p className="text-xl sm:text-xl font-semibold text-neutral-300 tracking-wide">Full Stack Developer</p>
 
-          <p className="text-sm text-neutral-500  transition-all">
+          <p className="text-md text-neutral-500  transition-all">
             coding is my superpower
             <span className="hover:animate-spin transition-all">🚀</span>
           </p>
 
           <div className="flex justify-center gap-6 pt-4">
             <a
-              href="https://github.com/nashift"
+              href="https://github.com/naaashif"
               target="_blank"
               className="text-neutral-400 hover:text-green-400 text-xl"
             >
@@ -47,7 +47,7 @@ export default function Hero() {
               <FaWhatsapp />
             </a>
             <a
-              href="https://www.instagram.com/nashif.me"
+              href="https://www.instagram.com/naaashif"
               target="_blank"
               className="text-neutral-400 hover:text-green-400 text-xl"
             >
